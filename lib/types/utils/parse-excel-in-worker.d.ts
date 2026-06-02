@@ -1,4 +1,4 @@
-import { WorkbookSnapshot } from './workbook-data-optimizer';
+import type { WorkbookSnapshot } from './workbook-data-optimizer';
 /**
  * 自定义 Excel 解析 Worker 工厂（Vite 等打包环境建议使用 ?worker 导入后传入）。
  */

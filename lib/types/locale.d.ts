@@ -1,5 +1,6 @@
-import { LocaleType, Univer } from '@univerjs/presets';
-import { PresetsPlusLocale } from './i18n/messages';
+import { LocaleType } from '@univerjs/presets';
+import type { Univer } from '@univerjs/presets';
+import type { PresetsPlusLocale } from './i18n/messages';
 export declare function resolveLocaleType(locale: PresetsPlusLocale): LocaleType;
 export declare function getSheetsCoreLocaleBundles(): {
     zhCN: {

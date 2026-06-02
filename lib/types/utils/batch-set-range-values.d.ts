@@ -1,4 +1,4 @@
-import { IAccessor, ICellData, IObjectMatrixPrimitiveType } from '@univerjs/presets';
+import type { IAccessor, ICellData, IObjectMatrixPrimitiveType } from '@univerjs/presets';
 export interface BatchSetRangeValuesOptions {
     unitId: string;
     subUnitId: string;

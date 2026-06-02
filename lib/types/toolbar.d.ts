@@ -1,4 +1,4 @@
-import { IUniverSheetsCorePresetConfig } from '@univerjs/presets/preset-sheets-core';
+import type { IUniverSheetsCorePresetConfig } from '@univerjs/presets/preset-sheets-core';
 /** 工具栏布局模式 */
 export type SheetsToolbarRibbonType = NonNullable<IUniverSheetsCorePresetConfig['ribbonType']>;
 /** 菜单项配置（key 为 command id，如 sheet.command.set-range-bold） */

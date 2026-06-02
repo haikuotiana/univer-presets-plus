@@ -1,10 +1,25 @@
-import type { Plugin, PluginCtor } from '@univerjs/presets';
+import type { Plugin, PluginCtor, Univer } from '@univerjs/presets';
 import {
     createUniver,
     defaultTheme,
-    type Univer,
+    LocaleType,
+    mergeLocales,
 } from '@univerjs/presets';
-import { CalculationMode, UniverSheetsCorePreset, type IUniverSheetsCorePresetConfig } from '@univerjs/presets/preset-sheets-core';
+import {
+    CalculationMode,
+    UniverSheetsCorePreset,
+    type IUniverSheetsCorePresetConfig,
+} from '@univerjs/presets/preset-sheets-core';
+
+export {
+    CalculationMode,
+    UniverSheetsCorePreset,
+    createUniver,
+    defaultTheme,
+    LocaleType,
+    mergeLocales,
+};
+export type { Univer };
 
 import type { PresetsPlusLocale } from './i18n/messages';
 import { setPresetsPlusLocale } from './i18n/messages';

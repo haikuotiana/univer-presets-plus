@@ -1,4 +1,4 @@
-import { IWorkbookData } from '@univerjs/presets';
+import type { IWorkbookData } from '@univerjs/presets';
 export type WorkbookSnapshot = IWorkbookData;
 export declare function sanitizeWorkbookDrawingResources(workbookData: WorkbookSnapshot): WorkbookSnapshot;
 export declare function optimizeWorkbookData(workbookData: WorkbookSnapshot): WorkbookSnapshot;

@@ -1,6 +1,7 @@
-import { Univer, ICommandService, Injector, Plugin } from '@univerjs/presets';
+import type { Univer } from '@univerjs/presets';
+import { ICommandService, Injector, Plugin } from '@univerjs/presets';
 import { ComponentManager, IMenuManagerService } from '@univerjs/presets/preset-sheets-core';
-import { UniverAPILike } from '../utils/progressive-workbook-loader';
+import type { UniverAPILike } from '../utils/progressive-workbook-loader';
 export interface IImportExcelButtonPluginConfig {
     univer: Univer;
     univerAPI: UniverAPILike;

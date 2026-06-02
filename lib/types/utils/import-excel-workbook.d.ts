@@ -1,6 +1,6 @@
-import { Univer } from '@univerjs/presets';
-import { UniverAPILike } from './progressive-workbook-loader';
-import { WorkbookSnapshot } from './workbook-data-optimizer';
+import type { Univer } from '@univerjs/presets';
+import { type UniverAPILike } from './progressive-workbook-loader';
+import { type WorkbookSnapshot } from './workbook-data-optimizer';
 export interface ImportWorkbookDataOptions {
     batchRowSize?: number;
     onProgress?: (progress: number) => void;

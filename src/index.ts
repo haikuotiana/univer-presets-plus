@@ -1,4 +1,15 @@
-export { createUniverSheetsCore, type CreateUniverSheetsCoreOptions, type CreateUniverSheetsCoreResult } from './create-univer-sheets-core';
+export {
+    createUniverSheetsCore,
+    type CreateUniverSheetsCoreOptions,
+    type CreateUniverSheetsCoreResult,
+    CalculationMode,
+    UniverSheetsCorePreset,
+    createUniver,
+    defaultTheme,
+    LocaleType,
+    mergeLocales,
+    type Univer,
+} from './create-univer-sheets-core';
 
 export {
     resolveToolbarPresetConfig,
@@ -54,7 +65,3 @@ export {
 
 export { default as ImportExcelButtonPlugin, type IImportExcelButtonPluginConfig } from './plugins/import-excel-button';
 export { default as CalculateFormulasButtonPlugin, type ICalculateFormulasButtonPluginConfig } from './plugins/calculate-formulas-button';
-
-export { CalculationMode, UniverSheetsCorePreset } from '@univerjs/presets/preset-sheets-core';
-export { createUniver, defaultTheme, LocaleType, mergeLocales } from '@univerjs/presets';
-export type { Univer } from '@univerjs/presets';

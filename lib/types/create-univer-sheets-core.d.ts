@@ -1,9 +1,12 @@
-import { Plugin, PluginCtor, createUniver, Univer } from '@univerjs/presets';
-import { IUniverSheetsCorePresetConfig } from '@univerjs/presets/preset-sheets-core';
-import { PresetsPlusLocale } from './i18n/messages';
-import { ImportExcelWorkbookOptions, ImportWorkbookDataOptions, WorkbookSnapshot } from './utils/import-excel-workbook';
-import { DisposeSheetsCoreOptions } from './dispose';
-import { SheetsToolbarConfig } from './toolbar';
+import type { Plugin, PluginCtor, Univer } from '@univerjs/presets';
+import { createUniver, defaultTheme, LocaleType, mergeLocales } from '@univerjs/presets';
+import { CalculationMode, UniverSheetsCorePreset, type IUniverSheetsCorePresetConfig } from '@univerjs/presets/preset-sheets-core';
+export { CalculationMode, UniverSheetsCorePreset, createUniver, defaultTheme, LocaleType, mergeLocales, };
+export type { Univer };
+import type { PresetsPlusLocale } from './i18n/messages';
+import { type ImportExcelWorkbookOptions, type ImportWorkbookDataOptions, type WorkbookSnapshot } from './utils/import-excel-workbook';
+import { type DisposeSheetsCoreOptions } from './dispose';
+import { type SheetsToolbarConfig } from './toolbar';
 export type { DisposeSheetsCoreOptions };
 export interface CreateUniverSheetsCoreOptions extends Omit<Partial<IUniverSheetsCorePresetConfig>, 'toolbar' | 'ribbonType' | 'header' | 'contextMenu' | 'menu'> {
     /** 工具栏 / 顶栏 / 菜单项配置 */

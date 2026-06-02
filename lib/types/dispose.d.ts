@@ -1,5 +1,5 @@
-import { Univer } from '@univerjs/presets';
-import { UniverAPILike } from './utils/progressive-workbook-loader';
+import type { Univer } from '@univerjs/presets';
+import type { UniverAPILike } from './utils/progressive-workbook-loader';
 export interface DisposeSheetsCoreOptions {
     /** 是否清空挂载容器 DOM，默认 true */
     clearContainer?: boolean;

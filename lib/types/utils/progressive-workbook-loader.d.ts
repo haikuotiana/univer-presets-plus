@@ -1,5 +1,5 @@
-import { Univer } from '@univerjs/presets';
-import { WorkbookSnapshot } from './workbook-data-optimizer';
+import type { Univer } from '@univerjs/presets';
+import type { WorkbookSnapshot } from './workbook-data-optimizer';
 export interface ProgressiveLoadProgress {
     progress: number;
     sheetIndex: number;

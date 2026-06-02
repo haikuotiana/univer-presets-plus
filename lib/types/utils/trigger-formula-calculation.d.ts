@@ -1,4 +1,4 @@
-import { UniverAPILike } from './progressive-workbook-loader';
+import type { UniverAPILike } from './progressive-workbook-loader';
 export interface FormulaEngineLike {
     executeCalculation: () => void;
     onCalculationResultApplied: () => Promise<void>;
